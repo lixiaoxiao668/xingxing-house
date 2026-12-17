@@ -1,5 +1,5 @@
-const CACHE = "xingxing-house-65eb41ea";
-const ASSETS = ["./index.html","./manifest.webmanifest","./favicon.svg","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./assets/index-S9btM08Y.css","./assets/index-DQLJ35pg.js"];
+const CACHE = "xingxing-house-5b60de0c";
+const ASSETS = ["./index.html","./manifest.webmanifest","./favicon.svg","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./assets/index-DenuaBUJ.css","./assets/index-CPQka4iy.js"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
